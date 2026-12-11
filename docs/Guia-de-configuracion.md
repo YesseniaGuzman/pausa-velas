@@ -4,12 +4,14 @@
 
 10 de diciembre de 2026 · Valores de referencia en dólares estadounidenses.
 
+La [app pública de prueba de Pausa](https://pausa-velas.vercel.app/) está en Vercel. El [repositorio privado](https://github.com/YesseniaGuzman/pausa-velas) contiene su código y una copia del esquema. La app está preparada para añadirse a la pantalla de inicio. Los pedidos son de prueba y las imágenes son referencias generadas con ImageGen.
+
 Empieza con el catálogo y un pedido ficticio. Después conecta tus cuentas en modo de prueba. El paso a ventas reales llega cuando puedas conciliar un cobro, comprobar el inventario y coordinar la entrega del mismo pedido desde tu panel.
 
 ## 1. Prepara el entorno de prueba
 
-1. Para renovar la autorización de Higgsfield, abre **Configuración → Plugins → Higgsfield**, selecciona la cuenta conectada y usa **Reconectar** si aparece. Después vuelve al chat donde estás preparando Pausa. [Reconectar una aplicación](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [Conectar Higgsfield](https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent)
-2. Cuando tengas el enlace de Pausa en Higgsfield, ábrelo desde un teléfono y un ordenador. Recorre el catálogo, agrega una vela, cambia su cantidad, crea una vela personalizada y completa un pedido ficticio. Usa un correo de prueba y una dirección inventada.
+1. Abre la [app de prueba de Pausa](https://pausa-velas.vercel.app/) desde un teléfono y un ordenador.
+2. Recorre el catálogo, agrega una vela, cambia su cantidad y crea una vela personalizada. Para completar un pedido ficticio, accede con un correo de prueba ya verificado en el proyecto de Supabase.
 3. Confirma los datos que luego aparecerán en la tienda. Revisa nombre comercial, fotos aprobadas, precios, unidades, tipos de cera, variantes de fragancia, capacidad de los recipientes y costo de entrega. Mantén la preparación de las velas personalizadas en aproximadamente siete días, sujeta al curado. Habilita la entrega de cada encargo cuando esté listo.
 
 ### Abre el proyecto central en Supabase
@@ -115,3 +117,4 @@ Guarda el identificador de cada prueba, su fecha, resultado y captura. Completa 
 | Tiendas móviles | Apple Developer Program publica US$99 por año. Google Play Console publica US$25 de registro por única vez. [Apple](https://developer.apple.com/programs/whats-included) · [Google Play](https://support.google.com/googleplay/android-developer/answer/6112435?hl=es) |
 
 Las tarifas de referencia pueden cambiar. Confirma el importe en la cuenta de cada servicio antes de activar facturación. Los costos de cera, envases, embalaje, entregas propias y comisiones forman parte de tu margen por pedido.
+
