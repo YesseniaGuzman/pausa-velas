@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es-SV">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Velas y rituales para bajar el ritmo. Explora cuatro fragancias o crea una vela a tu medida.">
+  <meta property="og:title" content="Pausa · Velas y rituales">
+  <meta property="og:description" content="Velas y rituales para bajar el ritmo.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pausa · Velas y rituales</title>
+  <link rel="icon" href="assets/pausa.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+  <script src="pwa.js" defer></script>
+</head>
+<body>
+  <p class="preview-notice">Prototipo de Pausa · Solo pruebas, sin ventas ni cobros.</p>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="wordmark" href="#inicio" aria-label="Pausa, inicio">pausa<span>.</span></a>
+      <nav class="main-navigation" aria-label="Principal">
+        <a href="#coleccion">Colección</a><a href="#estudio">Crea tu vela</a><a href="#diario">Diario</a><a href="#historia">Nuestra historia</a>
+      </nav>
+      <div class="nav-tools">
+        <button type="button" data-open="admin" hidden>Panel</button>
+        <button type="button" data-open="account">Mi cuenta</button>
+        <button class="bag-trigger" type="button" data-open="cart"><svg width="17" height="18" viewBox="0 0 20 22" fill="none" aria-hidden="true"><path d="M4 7h12l1.5 13h-15L4 7Z M7 8V5a3 3 0 1 1 6 0v3" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg> <span>Carrito</span> <span class="bag-count" id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="hero-label">Velas aromáticas</p>
+        <h1 id="hero-heading">Una luz para<br><em>volver a ti.</em></h1>
+        <p class="hero-intro">Velas y rituales para bajar el ritmo y volver a lo que importa.</p>
+        <div class="hero-links"><a class="hero-button" href="#coleccion">Explorar colección</a><a class="line-link" href="#estudio">Crea tu vela</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero.jpg" width="1536" height="1024" alt="Vela de cerámica color marfil encendida sobre piedra y lino, iluminada por el sol de la tarde" fetchpriority="high">
+      </div>
+    </section>
+    <section class="collection section-shell" id="coleccion" aria-labelledby="collection-heading">
+      <div class="collection-heading">
+        <div><h2 id="collection-heading">La colección</h2><p>Cuatro aromas para distintos momentos del día.</p></div>
+        <div class="filters" role="group" aria-label="Filtrar por perfil aromático">
+          <button type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="floral" aria-pressed="false">Floral</button>
+          <button type="button" data-filter="amaderado" aria-pressed="false">Amaderado</button>
+          <button type="button" data-filter="calido" aria-pressed="false">Cálido</button>
+          <button type="button" data-filter="citrico" aria-pressed="false">Cítrico</button>
+        </div>
+      </div>
+      <p id="catalog-status" class="subtle" role="status">Cargando el catálogo…</p>
+      <div id="catalog-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+    <section class="studio" id="estudio" aria-labelledby="studio-heading">
+      <div class="section-shell studio-grid">
+        <div class="studio-visual"><img id="custom-image" src="assets/hero.jpg" width="1536" height="1024" alt="Vista ilustrativa de una vela de cerámica" loading="lazy"><span>Vista previa ilustrativa</span></div>
+        <div class="studio-copy">
+          <h2 id="studio-heading">Hazla <em>tuya.</em></h2>
+          <p>Escoge la cera, el aroma y el recipiente de tu vela. La preparamos en aproximadamente siete días, según el curado.</p>
+          <form id="custom-form" class="studio-form">
+            <label>Cera<select name="wax"><option value="soy">Cera de soya</option><option value="coconut">Cera de coco</option><option value="beeswax">Cera de abeja</option></select></label>
+            <label>Fragancia<select name="fragrance"><option value="lavender">Lavanda</option><option value="sandalwood">Sándalo</option><option value="vanilla">Vainilla</option><option value="bergamot">Bergamota</option><option value="amber">Ámbar</option><option value="fig">Higo</option><option value="jasmine">Jazmín</option><option value="eucalyptus">Eucalipto</option><option value="rose-oud">Rosa y oud</option><option value="white-tea">Té blanco</option></select></label>
+            <label>Recipiente<select name="vessel"><option value="ceramic">Cerámica minimalista</option><option value="amber-glass">Cristal ámbar</option><option value="white-marble">Mármol blanco</option><option value="black-gold-glass">Cristal negro y dorado</option></select></label>
+            <p class="studio-summary" id="custom-summary" aria-live="polite">Cera de soya · Lavanda · Cerámica minimalista</p>
+            <div class="studio-action"><output id="custom-price" aria-live="polite">US$32.00</output><button type="submit">Agregar mi vela</button></div>
+            <p id="custom-status" class="subtle" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="journal section-shell" id="diario" aria-labelledby="journal-heading">
+      <div class="journal-lead"><h2 id="journal-heading">Rituales <em>y diario</em></h2><p>Ideas para llevar un poco más de atención a tu día.</p></div>
+      <div class="journal-grid">
+        <img src="assets/ritual.jpg" width="1536" height="1024" loading="lazy" alt="Un cuaderno abierto junto a una vela encendida sobre una mesa de madera">
+        <div id="journal-list"></div>
+      </div>
+    </section>
+    <section class="story" id="historia" aria-labelledby="story-heading">
+      <div class="section-shell story-inner">
+        <h2 id="story-heading">Hacer espacio para <em>lo cotidiano.</em></h2>
+        <div><p>Pausa nace del deseo de vivir con más atención. Una luz cálida y un aroma elegido con intención pueden marcar el paso entre el ruido del día y un momento propio.</p><p>Reunimos fragancias, objetos y lecturas para acompañar esos instantes.</p></div>
+      </div>
+    </section>
+    <section class="newsletter section-shell" id="newsletter" aria-labelledby="newsletter-heading">
+      <div><p class="newsletter-name">The Slow Living Journal</p><h2 id="newsletter-heading">The Art of <em>Slowing Down</em></h2><p>Una carta semanal sobre aromas, pequeños rituales y formas de prestar atención a lo cotidiano.</p></div>
+      <form id="newsletter-form">
+        <label for="newsletter-email">Correo electrónico</label>
+        <div class="subscribe-row"><input id="newsletter-email" name="email" type="email" autocomplete="email" required><button type="submit">Suscribirme</button></div>
+        <label class="consent"><input name="consent" type="checkbox" required> Quiero recibir The Slow Living Journal por correo.</label>
+        <p id="newsletter-status" class="subtle" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <div><a class="wordmark" href="#inicio" aria-label="Pausa, volver al inicio">pausa<span>.</span></a><p>Slow down. Breathe deeply. Reconnect.</p></div>
+      <div class="footer-links"><a href="#coleccion">Colección</a><a href="#estudio">Personalización</a><a href="#diario">Diario</a><button type="button" data-open="account">Cuenta y pedidos</button></div>
+      <p class="demo-label">El Salvador · Tienda de prueba<br>Precios e inventario ilustrativos. Los pedidos de prueba no generan cobros.</p>
+    </div>
+  </footer>
+  <dialog class="sheet" id="cart-dialog" aria-labelledby="cart-title">
+    <header class="sheet-head"><h1 id="cart-title">Tu carrito</h1><form method="dialog"><button class="close-button" aria-label="Cerrar carrito" autofocus>×</button></form></header>
+    <div class="sheet-content" id="cart-body"></div>
+  </dialog>
+  <dialog class="sheet" id="account-dialog" aria-labelledby="account-title">
+    <header class="sheet-head"><h1 id="account-title">Mi cuenta</h1><form method="dialog"><button class="close-button" aria-label="Cerrar mi cuenta" autofocus>×</button></form></header>
+    <div class="sheet-content" id="account-body"></div>
+  </dialog>
+  <dialog class="sheet sheet-wide" id="admin-dialog" aria-labelledby="admin-title">
+    <header class="sheet-head"><h1 id="admin-title">Gestión de Pausa</h1><form method="dialog"><button class="close-button" aria-label="Cerrar gestión" autofocus>×</button></form></header>
+    <div class="sheet-content" id="admin-body"></div>
+  </dialog>
+  <dialog class="article-dialog" id="article-dialog" aria-labelledby="article-title">
+    <header class="sheet-head"><h1 id="article-title">El Diario</h1><form method="dialog"><button class="close-button" aria-label="Cerrar artículo" autofocus>×</button></form></header>
+    <div class="sheet-content prose" id="article-body"></div>
+  </dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="notice section-shell">Activa JavaScript para usar el catálogo y el carrito.</p></noscript>
+</body>
+</html>

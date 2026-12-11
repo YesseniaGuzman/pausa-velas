@@ -1,0 +1,103 @@
+{
+  "brand": {
+    "name": "Pausa",
+    "tagline": "Slow down. Breathe deeply. Reconnect.",
+    "headline": "Una luz para volver a ti",
+    "intro": "Velas y rituales para bajar el ritmo y volver a lo que importa.",
+    "aboutTitle": "Hacer espacio para lo cotidiano",
+    "about": [
+      "Pausa nace del deseo de vivir con más atención. Una luz cálida y un aroma elegido con intención pueden marcar el paso entre el ruido del día y un momento propio.",
+      "Reunimos fragancias, objetos y lecturas para acompañar esos instantes. Puedes encontrar un aroma que te resulte familiar o combinar cera, fragancia y recipiente para crear una vela que se sienta tuya."
+    ],
+    "signoff": "More than a candle. A moment for yourself."
+  },
+  "products": {
+    "stillness": {
+      "name": "Stillness",
+      "fragrance": "Lavanda",
+      "mood": "Calma",
+      "notes": "Floral · herbal",
+      "description": "Una lavanda suave y herbal para acompañar las horas en que baja la luz."
+    },
+    "grounded": {
+      "name": "Grounded",
+      "fragrance": "Sándalo",
+      "mood": "Conexión",
+      "notes": "Amaderado · cremoso",
+      "description": "Sándalo de fondo cremoso y madera suave. Un aroma para volver a lo familiar."
+    },
+    "soft-moments": {
+      "name": "Soft Moments",
+      "fragrance": "Vainilla y ámbar",
+      "mood": "Confort",
+      "notes": "Cálido · dulce",
+      "description": "La suavidad de la vainilla se encuentra con un fondo cálido de ámbar."
+    },
+    "renewal": {
+      "name": "Renewal",
+      "fragrance": "Bergamota y eucalipto",
+      "mood": "Frescura",
+      "notes": "Cítrico · verde",
+      "description": "Bergamota luminosa y un toque verde de eucalipto para estrenar la mañana."
+    }
+  },
+  "journal": [
+    {
+      "id": "al-caer-la-tarde",
+      "tag": "Rituales",
+      "title": "Al caer la tarde",
+      "summary": "Un gesto sencillo para cerrar el día y hacer espacio a la noche.",
+      "minutes": 2,
+      "paragraphs": [
+        "Despeja un rincón de la mesa, baja la luz y guarda el teléfono unos minutos. Si enciendes una vela, nota primero cómo cambia la habitación cuando te sientas cerca. Quizá lo primero que percibas sea el silencio.",
+        "Hazte una pregunta sencilla. ¿Qué quiero dejar aquí por hoy? Puedes escribir una palabra en un papel. Apaga la vela al terminar y deja el papel donde puedas encontrarlo mañana."
+      ],
+      "imageAlt": "Una vela en un vaso ámbar junto a una taza sobre lino, iluminadas por la última luz de la tarde",
+      "artDirection": "Fotografía editorial horizontal 4:3, mesa de nogal, vela encendida en vaso ámbar de pared gruesa y taza mate sobre lino crudo. Luz oblicua del atardecer entrando desde la izquierda, sombras abiertas, tonos arena y espresso. Escena íntima, cámara al nivel de la mesa, sin manos ni texto."
+    },
+    {
+      "id": "elige-un-aroma",
+      "tag": "Aromas",
+      "title": "Un aroma para cada momento",
+      "summary": "Explora lo que te sugieren las notas florales, cítricas y amaderadas.",
+      "minutes": 2,
+      "paragraphs": [
+        "Empieza por el momento en que usarás la vela. ¿Te la imaginas junto a un desayuno lento, sobre el escritorio o al final del día? Luego pregúntate qué aromas sueles buscar por gusto. Una cáscara de bergamota, un ramo de lavanda o una caja de madera pueden darte pistas.",
+        "Si estás entre dos fragancias, piensa en el espacio. Una nota verde y cítrica puede gustarte junto a una ventana abierta. El sándalo o el ámbar pueden sentirse en casa junto a tus libros. Quédate con el aroma que quieras volver a encontrar."
+      ],
+      "imageAlt": "Cáscara de bergamota, ramitas de eucalipto y una vela sobre piedra clara",
+      "artDirection": "Fotografía horizontal 4:3 cenital de una bergamota abierta con una cinta larga de piel, dos ramitas de eucalipto y la boca de una vela marfil sin encender. Base de piedra caliza, luz fría difusa de ventana, brillos naturales de la fruta, composición hacia el tercio derecho. Sin letras ni etiquetas."
+    },
+    {
+      "id": "tres-lineas",
+      "tag": "Escritura",
+      "title": "Tres líneas al final del día",
+      "summary": "Una práctica breve para recordar los detalles que suelen escaparse.",
+      "minutes": 2,
+      "paragraphs": [
+        "Abre un cuaderno y escribe tres líneas. En la primera, anota algo que viste. En la segunda, un sonido o un aroma que recuerdes. En la tercera, algo que quieras repetir. Una taza, la lluvia en el patio o cinco minutos de lectura bastan.",
+        "Vuelve a esas líneas al final de la semana. Fíjate si aparece alguna cosa más de una vez. Tal vez ahí encuentres algo a lo que quieras hacerle más espacio."
+      ],
+      "imageAlt": "Un cuaderno abierto y un lápiz sobre una mesa, al lado de una vela de cerámica",
+      "artDirection": "Fotografía editorial horizontal 4:3 con cuaderno de papel marfil abierto en blanco, lápiz de madera y borde de vela de cerámica color salvia. Mesa de roble claro; sombras finas de una ventana cruzando el papel. Plano elevado a 45 grados, foco en la textura del papel, sin escritura ni manos."
+    }
+  ],
+  "newsletter": {
+    "name": "The Slow Living Journal",
+    "headline": "The Art of Slowing Down",
+    "description": "Una carta semanal sobre aromas, pequeños rituales y formas de prestar atención a lo cotidiano.",
+    "checkoutOptIn": "Quiero recibir The Slow Living Journal por correo.",
+    "issue": {
+      "status": "Borrador de ejemplo",
+      "subject": "Un rincón para bajar el ritmo",
+      "preheader": "Un ritual de tarde y una pregunta para cerrar el día.",
+      "paragraphs": [
+        "Hola,",
+        "Hoy te proponemos escoger un rincón de tu casa y pasar unos minutos ahí. Abre la ventana, prepara una bebida o enciende una vela mientras lees. Fíjate en un detalle que normalmente pasas por alto. Puede ser la forma de una sombra, el sonido de los platos o el aroma que queda en la taza.",
+        "Antes de seguir con tu día, apunta lo que notaste. ¿Te gustaría volver a ese momento mañana?",
+        "Hasta la próxima,",
+        "Pausa"
+      ]
+    }
+  }
+}
